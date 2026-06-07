@@ -1,0 +1,35 @@
+|compareswap
+a[0] => ~NO_FANOUT~
+a[1] => ~NO_FANOUT~
+a[2] => ~NO_FANOUT~
+a[3] => ~NO_FANOUT~
+a[4] => ~NO_FANOUT~
+a[5] => ~NO_FANOUT~
+a[6] => ~NO_FANOUT~
+a[7] => ~NO_FANOUT~
+b[0] => ~NO_FANOUT~
+b[1] => ~NO_FANOUT~
+b[2] => ~NO_FANOUT~
+b[3] => ~NO_FANOUT~
+b[4] => ~NO_FANOUT~
+b[5] => ~NO_FANOUT~
+b[6] => ~NO_FANOUT~
+b[7] => ~NO_FANOUT~
+low[0] <= <GND>
+low[1] <= <GND>
+low[2] <= <GND>
+low[3] <= <GND>
+low[4] <= <GND>
+low[5] <= <GND>
+low[6] <= <GND>
+low[7] <= <GND>
+high[0] <= <GND>
+high[1] <= <GND>
+high[2] <= <GND>
+high[3] <= <GND>
+high[4] <= <GND>
+high[5] <= <GND>
+high[6] <= <GND>
+high[7] <= <GND>
+
+

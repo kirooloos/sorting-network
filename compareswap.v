@@ -1,0 +1,23 @@
+/*
+ * compareswap
+ * ----------------
+ * By: Kyrollos Caras
+ * For: University of Leeds
+ * Date: 7th June 2026
+ *
+ * Description
+ * -----------
+ * A  compare-swap module the basic building block of a sorting network.
+ * Takes two unsigned values and outputs the smaller on 'low' and the larger.
+ */
+ 
+ module compareswap #(parameter WIDTH = 8) (
+ 
+    input  [WIDTH-1:0] a,
+    input  [WIDTH-1:0] b,
+    output [WIDTH-1:0] low,
+    output [WIDTH-1:0] high
+	 
+);
+
+endmodule
