@@ -1,5 +1,5 @@
 Analysis & Synthesis report for sortingnetworktop
-Sun Jun  7 17:34:05 2026
+Sun Jun  7 17:43:32 2026
 Quartus Prime Version 22.1std.2 Build 922 07/20/2023 SC Lite Edition
 
 
@@ -44,7 +44,7 @@ https://fpgasoftware.intel.com/eula.
 +----------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                     ;
 +---------------------------------+------------------------------------------------+
-; Analysis & Synthesis Status     ; Successful - Sun Jun  7 17:34:05 2026          ;
+; Analysis & Synthesis Status     ; Successful - Sun Jun  7 17:43:32 2026          ;
 ; Quartus Prime Version           ; 22.1std.2 Build 922 07/20/2023 SC Lite Edition ;
 ; Revision Name                   ; sortingnetworktop                              ;
 ; Top-level Entity Name           ; compareswap                                    ;
@@ -176,31 +176,31 @@ https://fpgasoftware.intel.com/eula.
 +----------------------------------+-----------------+------------------------+---------------------------------------------------------------------------------+---------+
 
 
-+-----------------------------------------------------+
-; Analysis & Synthesis Resource Usage Summary         ;
-+---------------------------------------------+-------+
-; Resource                                    ; Usage ;
-+---------------------------------------------+-------+
-; Estimate of Logic utilization (ALMs needed) ; 0     ;
-;                                             ;       ;
-; Combinational ALUT usage for logic          ; 0     ;
-;     -- 7 input functions                    ; 0     ;
-;     -- 6 input functions                    ; 0     ;
-;     -- 5 input functions                    ; 0     ;
-;     -- 4 input functions                    ; 0     ;
-;     -- <=3 input functions                  ; 0     ;
-;                                             ;       ;
-; Dedicated logic registers                   ; 0     ;
-;                                             ;       ;
-; I/O pins                                    ; 32    ;
-;                                             ;       ;
-; Total DSP Blocks                            ; 0     ;
-;                                             ;       ;
-; Maximum fan-out node                        ; a[0]  ;
-; Maximum fan-out                             ; 1     ;
-; Total fan-out                               ; 32    ;
-; Average fan-out                             ; 0.50  ;
-+---------------------------------------------+-------+
++-----------------------------------------------------------+
+; Analysis & Synthesis Resource Usage Summary               ;
++---------------------------------------------+-------------+
+; Resource                                    ; Usage       ;
++---------------------------------------------+-------------+
+; Estimate of Logic utilization (ALMs needed) ; 12          ;
+;                                             ;             ;
+; Combinational ALUT usage for logic          ; 22          ;
+;     -- 7 input functions                    ; 0           ;
+;     -- 6 input functions                    ; 1           ;
+;     -- 5 input functions                    ; 14          ;
+;     -- 4 input functions                    ; 7           ;
+;     -- <=3 input functions                  ; 0           ;
+;                                             ;             ;
+; Dedicated logic registers                   ; 0           ;
+;                                             ;             ;
+; I/O pins                                    ; 32          ;
+;                                             ;             ;
+; Total DSP Blocks                            ; 0           ;
+;                                             ;             ;
+; Maximum fan-out node                        ; LessThan0~3 ;
+; Maximum fan-out                             ; 14          ;
+; Total fan-out                               ; 152         ;
+; Average fan-out                             ; 1.77        ;
++---------------------------------------------+-------------+
 
 
 +----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -208,7 +208,7 @@ https://fpgasoftware.intel.com/eula.
 +----------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+---------------------+-------------+--------------+
 ; Compilation Hierarchy Node ; Combinational ALUTs ; Dedicated Logic Registers ; Block Memory Bits ; DSP Blocks ; Pins ; Virtual Pins ; Full Hierarchy Name ; Entity Name ; Library Name ;
 +----------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+---------------------+-------------+--------------+
-; |compareswap               ; 0 (0)               ; 0 (0)                     ; 0                 ; 0          ; 32   ; 0            ; |compareswap        ; compareswap ; work         ;
+; |compareswap               ; 22 (22)             ; 0 (0)                     ; 0                 ; 0          ; 32   ; 0            ; |compareswap        ; compareswap ; work         ;
 +----------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+---------------------+-------------+--------------+
 Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
 
@@ -243,13 +243,15 @@ Note: In order to hide this table in the UI and the text report file, please set
 +-----------------------+-----------------------------+
 ; Type                  ; Count                       ;
 +-----------------------+-----------------------------+
-; arriav_lcell_comb     ; 1                           ;
-;     normal            ; 1                           ;
-;         0 data inputs ; 1                           ;
+; arriav_lcell_comb     ; 22                          ;
+;     normal            ; 22                          ;
+;         4 data inputs ; 7                           ;
+;         5 data inputs ; 14                          ;
+;         6 data inputs ; 1                           ;
 ; boundary_port         ; 32                          ;
 ;                       ;                             ;
-; Max LUT depth         ; 0.00                        ;
-; Average LUT depth     ; 0.00                        ;
+; Max LUT depth         ; 3.00                        ;
+; Average LUT depth     ; 2.74                        ;
 +-----------------------+-----------------------------+
 
 
@@ -268,59 +270,24 @@ Note: In order to hide this table in the UI and the text report file, please set
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 22.1std.2 Build 922 07/20/2023 SC Lite Edition
-    Info: Processing started: Sun Jun  7 17:33:56 2026
+    Info: Processing started: Sun Jun  7 17:43:22 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off sortingnetworktop -c sortingnetworktop
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 4 of the 4 processors detected
 Info (12021): Found 1 design units, including 1 entities, in source file compareswap.v
     Info (12023): Found entity 1: compareswap File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 14
 Info (12127): Elaborating entity "compareswap" for the top level hierarchy
-Warning (10034): Output port "low" at compareswap.v(18) has no driver File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 18
-Warning (10034): Output port "high" at compareswap.v(21) has no driver File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 21
-Warning (12158): Entity "compareswap" contains only dangling pins
-Warning (13024): Output pins are stuck at VCC or GND
-    Warning (13410): Pin "low[0]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 18
-    Warning (13410): Pin "low[1]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 18
-    Warning (13410): Pin "low[2]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 18
-    Warning (13410): Pin "low[3]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 18
-    Warning (13410): Pin "low[4]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 18
-    Warning (13410): Pin "low[5]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 18
-    Warning (13410): Pin "low[6]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 18
-    Warning (13410): Pin "low[7]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 18
-    Warning (13410): Pin "high[0]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 21
-    Warning (13410): Pin "high[1]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 21
-    Warning (13410): Pin "high[2]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 21
-    Warning (13410): Pin "high[3]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 21
-    Warning (13410): Pin "high[4]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 21
-    Warning (13410): Pin "high[5]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 21
-    Warning (13410): Pin "high[6]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 21
-    Warning (13410): Pin "high[7]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 21
+Info (286030): Timing-Driven Synthesis is running
 Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
     Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
-Warning (21074): Design contains 16 input pin(s) that do not drive logic
-    Warning (15610): No output dependent on input pin "a[0]" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 16
-    Warning (15610): No output dependent on input pin "a[1]" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 16
-    Warning (15610): No output dependent on input pin "a[2]" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 16
-    Warning (15610): No output dependent on input pin "a[3]" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 16
-    Warning (15610): No output dependent on input pin "a[4]" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 16
-    Warning (15610): No output dependent on input pin "a[5]" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 16
-    Warning (15610): No output dependent on input pin "a[6]" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 16
-    Warning (15610): No output dependent on input pin "a[7]" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 16
-    Warning (15610): No output dependent on input pin "b[0]" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 17
-    Warning (15610): No output dependent on input pin "b[1]" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 17
-    Warning (15610): No output dependent on input pin "b[2]" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 17
-    Warning (15610): No output dependent on input pin "b[3]" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 17
-    Warning (15610): No output dependent on input pin "b[4]" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 17
-    Warning (15610): No output dependent on input pin "b[5]" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 17
-    Warning (15610): No output dependent on input pin "b[6]" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 17
-    Warning (15610): No output dependent on input pin "b[7]" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 17
-Info (21057): Implemented 32 device resources after synthesis - the final resource count might be different
+Info (21057): Implemented 54 device resources after synthesis - the final resource count might be different
     Info (21058): Implemented 16 input pins
     Info (21059): Implemented 16 output pins
-Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 38 warnings
-    Info: Peak virtual memory: 4846 megabytes
-    Info: Processing ended: Sun Jun  7 17:34:05 2026
-    Info: Elapsed time: 00:00:09
+    Info (21061): Implemented 22 logic cells
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 1 warning
+    Info: Peak virtual memory: 4850 megabytes
+    Info: Processing ended: Sun Jun  7 17:43:32 2026
+    Info: Elapsed time: 00:00:10
     Info: Total CPU time (on all processors): 00:00:22
 
 
