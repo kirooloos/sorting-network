@@ -1,0 +1,67 @@
+/*
+ * samplebuffer
+ * ----------------
+ * By: Kyrollos Caras
+ * For: University of Leeds
+ * Date: 17th June 2026
+ *
+ * Description
+ * -----------
+ * The DE1-SoC only has 8 switches but the network needs 8 values.
+ * So this module loads one value at a time. Each time 'load' is
+ * pulsed it stores the current switch value into the next slot,
+ * 0 then 1 then 2 ... up to 7, then wraps back to 0.
+ *
+ * The 8 stored values come out as one flat bus ready for the network.
+ */
+
+module samplebuffer #(parameter WIDTH = 8) (
+
+    input clock,   // system clock
+    input reset,   // asynchronous reset
+
+    input load,                  // pulse high to store one value
+    input [WIDTH-1:0] value,     // the value to store (from switches)
+
+    output [8*WIDTH-1:0] out_data,   // the 8 stored values
+    output reg [2:0] index           // which slot is next (shown on leds)
+
+);
+
+
+    reg [WIDTH-1:0] slots [0:7];   // the 8 storage slots
+    integer i;
+
+
+    always @(posedge clock or posedge reset) begin
+
+        if (reset) begin
+
+            index <= 3'd0;
+            for (i = 0; i < 8; i = i + 1) begin
+                slots[i] <= 0;
+            end
+
+        end else begin
+
+            if (load) begin
+                slots[index] <= value;     // store into the current slot
+                index <= index + 1'b1;     // move to the next slot (wraps at 8)
+            end
+
+        end
+    end
+
+
+    // pack the 8 slots into the output bus
+    assign out_data[0*WIDTH +: WIDTH] = slots[0];
+    assign out_data[1*WIDTH +: WIDTH] = slots[1];
+    assign out_data[2*WIDTH +: WIDTH] = slots[2];
+    assign out_data[3*WIDTH +: WIDTH] = slots[3];
+    assign out_data[4*WIDTH +: WIDTH] = slots[4];
+    assign out_data[5*WIDTH +: WIDTH] = slots[5];
+    assign out_data[6*WIDTH +: WIDTH] = slots[6];
+    assign out_data[7*WIDTH +: WIDTH] = slots[7];
+
+
+endmodule
