@@ -1,5 +1,5 @@
 /*
- * compareswap
+ * CompareSwap
  * ----------------
  * By: Kyrollos Caras
  * For: University of Leeds
@@ -11,7 +11,7 @@
  * Takes two unsigned values and outputs the smaller on 'low' and the larger.
  */
  
-module compareswap #(parameter WIDTH = 8) (
+module CompareSwap #(parameter WIDTH = 8) (
 
     input  [WIDTH-1:0] a,     // first input
     input  [WIDTH-1:0] b,     // second input

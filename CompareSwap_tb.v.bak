@@ -1,0 +1,53 @@
+/*
+ * compareswap_tb
+ * ----------------
+ * By: Kyrollos Caras
+ * For: University of Leeds
+ * Date: 17th June 2026
+ *
+ * Description
+ * -----------
+ * Testbench for the compareswap module.
+ * Sets a and b to different values and prints low and high.
+ */
+
+`timescale 1ns/1ps
+
+module compareswap_tb;
+
+    reg  [7:0] a;
+    reg  [7:0] b;
+    wire [7:0] low;
+    wire [7:0] high;
+
+    // connect the module being tested
+    compareswap #(.WIDTH(8)) dut (
+        .a(a),
+        .b(b),
+        .low(low),
+        .high(high)
+    );
+
+    initial begin
+
+        a = 3; b = 7;        // a smaller
+        #10;
+        $display("a=%d b=%d  low=%d high=%d", a, b, low, high);
+
+        a = 9; b = 2;        // a bigger
+        #10;
+        $display("a=%d b=%d  low=%d high=%d", a, b, low, high);
+
+        a = 5; b = 5;        // equal
+        #10;
+        $display("a=%d b=%d  low=%d high=%d", a, b, low, high);
+
+        a = 0; b = 255;      // edge values
+        #10;
+        $display("a=%d b=%d  low=%d high=%d", a, b, low, high);
+
+        $finish;
+
+    end
+
+endmodule
