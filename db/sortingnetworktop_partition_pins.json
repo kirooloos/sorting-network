@@ -4,131 +4,227 @@
 			"name" : "Top",
 			"pins" : [
 				{
-					"name" : "low[0]",
+					"name" : "HEX0[0]",
 					"strict" : false
 				},
 				{
-					"name" : "low[1]",
+					"name" : "HEX0[1]",
 					"strict" : false
 				},
 				{
-					"name" : "low[2]",
+					"name" : "HEX0[2]",
 					"strict" : false
 				},
 				{
-					"name" : "low[3]",
+					"name" : "HEX0[3]",
 					"strict" : false
 				},
 				{
-					"name" : "low[4]",
+					"name" : "HEX0[4]",
 					"strict" : false
 				},
 				{
-					"name" : "low[5]",
+					"name" : "HEX0[5]",
 					"strict" : false
 				},
 				{
-					"name" : "low[6]",
+					"name" : "HEX0[6]",
 					"strict" : false
 				},
 				{
-					"name" : "low[7]",
+					"name" : "HEX1[0]",
 					"strict" : false
 				},
 				{
-					"name" : "high[0]",
+					"name" : "HEX1[1]",
 					"strict" : false
 				},
 				{
-					"name" : "high[1]",
+					"name" : "HEX1[2]",
 					"strict" : false
 				},
 				{
-					"name" : "high[2]",
+					"name" : "HEX1[3]",
 					"strict" : false
 				},
 				{
-					"name" : "high[3]",
+					"name" : "HEX1[4]",
 					"strict" : false
 				},
 				{
-					"name" : "high[4]",
+					"name" : "HEX1[5]",
 					"strict" : false
 				},
 				{
-					"name" : "high[5]",
+					"name" : "HEX1[6]",
 					"strict" : false
 				},
 				{
-					"name" : "high[6]",
+					"name" : "HEX2[0]",
 					"strict" : false
 				},
 				{
-					"name" : "high[7]",
+					"name" : "HEX2[1]",
 					"strict" : false
 				},
 				{
-					"name" : "b[0]",
+					"name" : "HEX2[2]",
 					"strict" : false
 				},
 				{
-					"name" : "a[0]",
+					"name" : "HEX2[3]",
 					"strict" : false
 				},
 				{
-					"name" : "a[3]",
+					"name" : "HEX2[4]",
 					"strict" : false
 				},
 				{
-					"name" : "b[3]",
+					"name" : "HEX2[5]",
 					"strict" : false
 				},
 				{
-					"name" : "a[2]",
+					"name" : "HEX2[6]",
 					"strict" : false
 				},
 				{
-					"name" : "b[2]",
+					"name" : "HEX3[0]",
 					"strict" : false
 				},
 				{
-					"name" : "a[1]",
+					"name" : "HEX3[1]",
 					"strict" : false
 				},
 				{
-					"name" : "b[1]",
+					"name" : "HEX3[2]",
 					"strict" : false
 				},
 				{
-					"name" : "a[5]",
+					"name" : "HEX3[3]",
 					"strict" : false
 				},
 				{
-					"name" : "b[5]",
+					"name" : "HEX3[4]",
 					"strict" : false
 				},
 				{
-					"name" : "a[7]",
+					"name" : "HEX3[5]",
 					"strict" : false
 				},
 				{
-					"name" : "b[7]",
+					"name" : "HEX3[6]",
 					"strict" : false
 				},
 				{
-					"name" : "a[6]",
+					"name" : "HEX4[0]",
 					"strict" : false
 				},
 				{
-					"name" : "b[6]",
+					"name" : "HEX4[1]",
 					"strict" : false
 				},
 				{
-					"name" : "a[4]",
+					"name" : "HEX4[2]",
 					"strict" : false
 				},
 				{
-					"name" : "b[4]",
+					"name" : "HEX4[3]",
+					"strict" : false
+				},
+				{
+					"name" : "HEX4[4]",
+					"strict" : false
+				},
+				{
+					"name" : "HEX4[5]",
+					"strict" : false
+				},
+				{
+					"name" : "HEX4[6]",
+					"strict" : false
+				},
+				{
+					"name" : "HEX5[0]",
+					"strict" : false
+				},
+				{
+					"name" : "HEX5[1]",
+					"strict" : false
+				},
+				{
+					"name" : "HEX5[2]",
+					"strict" : false
+				},
+				{
+					"name" : "HEX5[3]",
+					"strict" : false
+				},
+				{
+					"name" : "HEX5[4]",
+					"strict" : false
+				},
+				{
+					"name" : "HEX5[5]",
+					"strict" : false
+				},
+				{
+					"name" : "HEX5[6]",
+					"strict" : false
+				},
+				{
+					"name" : "LEDR[0]",
+					"strict" : false
+				},
+				{
+					"name" : "LEDR[1]",
+					"strict" : false
+				},
+				{
+					"name" : "LEDR[2]",
+					"strict" : false
+				},
+				{
+					"name" : "CLOCK_50",
+					"strict" : false
+				},
+				{
+					"name" : "KEY[0]",
+					"strict" : false
+				},
+				{
+					"name" : "KEY[1]",
+					"strict" : false
+				},
+				{
+					"name" : "SW[0]",
+					"strict" : false
+				},
+				{
+					"name" : "SW[1]",
+					"strict" : false
+				},
+				{
+					"name" : "SW[2]",
+					"strict" : false
+				},
+				{
+					"name" : "SW[3]",
+					"strict" : false
+				},
+				{
+					"name" : "SW[4]",
+					"strict" : false
+				},
+				{
+					"name" : "SW[5]",
+					"strict" : false
+				},
+				{
+					"name" : "SW[6]",
+					"strict" : false
+				},
+				{
+					"name" : "SW[7]",
 					"strict" : false
 				}
 			]

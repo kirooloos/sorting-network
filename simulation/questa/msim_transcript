@@ -1,0 +1,64 @@
+# Reading pref.tcl
+# Reading C:/Users/kyrol/modelsim.tcl
+# do sortingnetworktop_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+# vmap work rtl_work 
+# Copying C:/intelFPGA/20.1/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+C:/Users/kyrol/Workspace\ personal/sorting-network/sorting-network {C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetworkTop.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:55:18 on Jun 18,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/kyrol/Workspace personal/sorting-network/sorting-network" C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetworkTop.v 
+# -- Compiling module SortingNetworkTop
+# 
+# Top level modules:
+# 	SortingNetworkTop
+# End time: 00:55:19 on Jun 18,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/kyrol/Workspace\ personal/sorting-network/sorting-network {C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetwork.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:55:19 on Jun 18,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/kyrol/Workspace personal/sorting-network/sorting-network" C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetwork.v 
+# -- Compiling module SortingNetwork
+# 
+# Top level modules:
+# 	SortingNetwork
+# End time: 00:55:19 on Jun 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/kyrol/Workspace\ personal/sorting-network/sorting-network {C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SevenSegDriver.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:55:19 on Jun 18,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/kyrol/Workspace personal/sorting-network/sorting-network" C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SevenSegDriver.v 
+# -- Compiling module SevenSegDriver
+# 
+# Top level modules:
+# 	SevenSegDriver
+# End time: 00:55:19 on Jun 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/kyrol/Workspace\ personal/sorting-network/sorting-network {C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SampleBuffer.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:55:19 on Jun 18,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/kyrol/Workspace personal/sorting-network/sorting-network" C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SampleBuffer.v 
+# -- Compiling module SampleBuffer
+# 
+# Top level modules:
+# 	SampleBuffer
+# End time: 00:55:19 on Jun 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -vlog01compat -work work +incdir+C:/Users/kyrol/Workspace\ personal/sorting-network/sorting-network {C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/CompareSwap.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 00:55:19 on Jun 18,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/Users/kyrol/Workspace personal/sorting-network/sorting-network" C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/CompareSwap.v 
+# -- Compiling module CompareSwap
+# 
+# Top level modules:
+# 	CompareSwap
+# End time: 00:55:19 on Jun 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 

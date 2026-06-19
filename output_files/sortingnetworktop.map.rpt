@@ -1,5 +1,5 @@
 Analysis & Synthesis report for sortingnetworktop
-Sun Jun  7 17:43:32 2026
+Thu Jun 18 22:49:56 2026
 Quartus Prime Version 22.1std.2 Build 922 07/20/2023 SC Lite Edition
 
 
@@ -14,10 +14,31 @@ Quartus Prime Version 22.1std.2 Build 922 07/20/2023 SC Lite Edition
   6. Analysis & Synthesis Resource Usage Summary
   7. Analysis & Synthesis Resource Utilization by Entity
   8. General Register Statistics
-  9. Parameter Settings for User Entity Instance: Top-level Entity: |compareswap
- 10. Post-Synthesis Netlist Statistics for Top Partition
- 11. Elapsed Time Per Partition
- 12. Analysis & Synthesis Messages
+  9. Parameter Settings for User Entity Instance: SampleBuffer:buf_inst
+ 10. Parameter Settings for User Entity Instance: SortingNetwork:sort_inst
+ 11. Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c1_0
+ 12. Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c1_1
+ 13. Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c1_2
+ 14. Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c1_3
+ 15. Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c2_0
+ 16. Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c2_1
+ 17. Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c2_2
+ 18. Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c2_3
+ 19. Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c3_0
+ 20. Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c3_1
+ 21. Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c4_0
+ 22. Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c4_1
+ 23. Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c4_2
+ 24. Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c4_3
+ 25. Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c5_0
+ 26. Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c5_1
+ 27. Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c6_0
+ 28. Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c6_1
+ 29. Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c6_2
+ 30. Port Connectivity Checks: "SortingNetwork:sort_inst"
+ 31. Post-Synthesis Netlist Statistics for Top Partition
+ 32. Elapsed Time Per Partition
+ 33. Analysis & Synthesis Messages
 
 
 
@@ -44,14 +65,14 @@ https://fpgasoftware.intel.com/eula.
 +----------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                     ;
 +---------------------------------+------------------------------------------------+
-; Analysis & Synthesis Status     ; Successful - Sun Jun  7 17:43:32 2026          ;
+; Analysis & Synthesis Status     ; Successful - Thu Jun 18 22:49:56 2026          ;
 ; Quartus Prime Version           ; 22.1std.2 Build 922 07/20/2023 SC Lite Edition ;
 ; Revision Name                   ; sortingnetworktop                              ;
-; Top-level Entity Name           ; compareswap                                    ;
+; Top-level Entity Name           ; SortingNetworkTop                              ;
 ; Family                          ; Cyclone V                                      ;
 ; Logic utilization (in ALMs)     ; N/A                                            ;
-; Total registers                 ; 0                                              ;
-; Total pins                      ; 32                                             ;
+; Total registers                 ; 363                                            ;
+; Total pins                      ; 67                                             ;
 ; Total virtual pins              ; 0                                              ;
 ; Total block memory bits         ; 0                                              ;
 ; Total DSP Blocks                ; 0                                              ;
@@ -70,7 +91,7 @@ https://fpgasoftware.intel.com/eula.
 ; Option                                                                          ; Setting            ; Default Value      ;
 +---------------------------------------------------------------------------------+--------------------+--------------------+
 ; Device                                                                          ; 5CSEMA5F31C6       ;                    ;
-; Top-level entity name                                                           ; compareswap        ; sortingnetworktop  ;
+; Top-level entity name                                                           ; SortingNetworkTop  ; sortingnetworktop  ;
 ; Family name                                                                     ; Cyclone V          ; Cyclone V          ;
 ; Use smart compilation                                                           ; Off                ; Off                ;
 ; Enable parallel Assembler and Timing Analyzer during compilation                ; On                 ; On                 ;
@@ -160,56 +181,86 @@ https://fpgasoftware.intel.com/eula.
 ; Maximum allowed            ; 4           ;
 ;                            ;             ;
 ; Average used               ; 1.00        ;
-; Maximum used               ; 1           ;
+; Maximum used               ; 4           ;
 ;                            ;             ;
 ; Usage by Processor         ; % Time Used ;
 ;     Processor 1            ; 100.0%      ;
+;     Processors 2-4         ;   0.0%      ;
 +----------------------------+-------------+
 
 
-+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-; Analysis & Synthesis Source Files Read                                                                                                                                  ;
-+----------------------------------+-----------------+------------------------+---------------------------------------------------------------------------------+---------+
-; File Name with User-Entered Path ; Used in Netlist ; File Type              ; File Name with Absolute Path                                                    ; Library ;
-+----------------------------------+-----------------+------------------------+---------------------------------------------------------------------------------+---------+
-; compareswap.v                    ; yes             ; User Verilog HDL File  ; C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v ;         ;
-+----------------------------------+-----------------+------------------------+---------------------------------------------------------------------------------+---------+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Source Files Read                                                                                                                                        ;
++----------------------------------+-----------------+------------------------+---------------------------------------------------------------------------------------+---------+
+; File Name with User-Entered Path ; Used in Netlist ; File Type              ; File Name with Absolute Path                                                          ; Library ;
++----------------------------------+-----------------+------------------------+---------------------------------------------------------------------------------------+---------+
+; SortingNetworkTop.v              ; yes             ; User Verilog HDL File  ; C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetworkTop.v ;         ;
+; SortingNetwork.v                 ; yes             ; User Verilog HDL File  ; C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetwork.v    ;         ;
+; SevenSegDriver.v                 ; yes             ; User Verilog HDL File  ; C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SevenSegDriver.v    ;         ;
+; SampleBuffer.v                   ; yes             ; User Verilog HDL File  ; C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SampleBuffer.v      ;         ;
+; CompareSwap.v                    ; yes             ; User Verilog HDL File  ; C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/CompareSwap.v       ;         ;
++----------------------------------+-----------------+------------------------+---------------------------------------------------------------------------------------+---------+
 
 
-+-----------------------------------------------------------+
-; Analysis & Synthesis Resource Usage Summary               ;
-+---------------------------------------------+-------------+
-; Resource                                    ; Usage       ;
-+---------------------------------------------+-------------+
-; Estimate of Logic utilization (ALMs needed) ; 12          ;
-;                                             ;             ;
-; Combinational ALUT usage for logic          ; 22          ;
-;     -- 7 input functions                    ; 0           ;
-;     -- 6 input functions                    ; 1           ;
-;     -- 5 input functions                    ; 14          ;
-;     -- 4 input functions                    ; 7           ;
-;     -- <=3 input functions                  ; 0           ;
-;                                             ;             ;
-; Dedicated logic registers                   ; 0           ;
-;                                             ;             ;
-; I/O pins                                    ; 32          ;
-;                                             ;             ;
-; Total DSP Blocks                            ; 0           ;
-;                                             ;             ;
-; Maximum fan-out node                        ; LessThan0~3 ;
-; Maximum fan-out                             ; 14          ;
-; Total fan-out                               ; 152         ;
-; Average fan-out                             ; 1.77        ;
-+---------------------------------------------+-------------+
++--------------------------------------------------------------+
+; Analysis & Synthesis Resource Usage Summary                  ;
++---------------------------------------------+----------------+
+; Resource                                    ; Usage          ;
++---------------------------------------------+----------------+
+; Estimate of Logic utilization (ALMs needed) ; 241            ;
+;                                             ;                ;
+; Combinational ALUT usage for logic          ; 246            ;
+;     -- 7 input functions                    ; 0              ;
+;     -- 6 input functions                    ; 0              ;
+;     -- 5 input functions                    ; 0              ;
+;     -- 4 input functions                    ; 51             ;
+;     -- <=3 input functions                  ; 195            ;
+;                                             ;                ;
+; Dedicated logic registers                   ; 363            ;
+;                                             ;                ;
+; I/O pins                                    ; 67             ;
+;                                             ;                ;
+; Total DSP Blocks                            ; 0              ;
+;                                             ;                ;
+; Maximum fan-out node                        ; CLOCK_50~input ;
+; Maximum fan-out                             ; 363            ;
+; Total fan-out                               ; 2386           ;
+; Average fan-out                             ; 3.21           ;
++---------------------------------------------+----------------+
 
 
-+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-; Analysis & Synthesis Resource Utilization by Entity                                                                                                                                    ;
-+----------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+---------------------+-------------+--------------+
-; Compilation Hierarchy Node ; Combinational ALUTs ; Dedicated Logic Registers ; Block Memory Bits ; DSP Blocks ; Pins ; Virtual Pins ; Full Hierarchy Name ; Entity Name ; Library Name ;
-+----------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+---------------------+-------------+--------------+
-; |compareswap               ; 22 (22)             ; 0 (0)                     ; 0                 ; 0          ; 32   ; 0            ; |compareswap        ; compareswap ; work         ;
-+----------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+---------------------+-------------+--------------+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Utilization by Entity                                                                                                                                                                                      ;
++-------------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+--------------------------------------------------------------+-------------------+--------------+
+; Compilation Hierarchy Node    ; Combinational ALUTs ; Dedicated Logic Registers ; Block Memory Bits ; DSP Blocks ; Pins ; Virtual Pins ; Full Hierarchy Name                                          ; Entity Name       ; Library Name ;
++-------------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+--------------------------------------------------------------+-------------------+--------------+
+; |SortingNetworkTop            ; 246 (0)             ; 363 (0)                   ; 0                 ; 0          ; 67   ; 0            ; |SortingNetworkTop                                           ; SortingNetworkTop ; work         ;
+;    |SampleBuffer:buf_inst|    ; 11 (11)             ; 67 (67)                   ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SampleBuffer:buf_inst                     ; SampleBuffer      ; work         ;
+;    |SevenSegDriver:h0|        ; 7 (7)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SevenSegDriver:h0                         ; SevenSegDriver    ; work         ;
+;    |SevenSegDriver:h1|        ; 7 (7)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SevenSegDriver:h1                         ; SevenSegDriver    ; work         ;
+;    |SevenSegDriver:h2|        ; 7 (7)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SevenSegDriver:h2                         ; SevenSegDriver    ; work         ;
+;    |SevenSegDriver:h3|        ; 7 (7)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SevenSegDriver:h3                         ; SevenSegDriver    ; work         ;
+;    |SevenSegDriver:h4|        ; 7 (7)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SevenSegDriver:h4                         ; SevenSegDriver    ; work         ;
+;    |SevenSegDriver:h5|        ; 7 (7)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SevenSegDriver:h5                         ; SevenSegDriver    ; work         ;
+;    |SortingNetwork:sort_inst| ; 193 (0)             ; 296 (296)                 ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SortingNetwork:sort_inst                  ; SortingNetwork    ; work         ;
+;       |CompareSwap:c1_0|      ; 9 (9)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SortingNetwork:sort_inst|CompareSwap:c1_0 ; CompareSwap       ; work         ;
+;       |CompareSwap:c1_1|      ; 9 (9)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SortingNetwork:sort_inst|CompareSwap:c1_1 ; CompareSwap       ; work         ;
+;       |CompareSwap:c1_2|      ; 9 (9)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SortingNetwork:sort_inst|CompareSwap:c1_2 ; CompareSwap       ; work         ;
+;       |CompareSwap:c1_3|      ; 9 (9)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SortingNetwork:sort_inst|CompareSwap:c1_3 ; CompareSwap       ; work         ;
+;       |CompareSwap:c2_0|      ; 9 (9)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SortingNetwork:sort_inst|CompareSwap:c2_0 ; CompareSwap       ; work         ;
+;       |CompareSwap:c2_1|      ; 9 (9)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SortingNetwork:sort_inst|CompareSwap:c2_1 ; CompareSwap       ; work         ;
+;       |CompareSwap:c2_2|      ; 9 (9)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SortingNetwork:sort_inst|CompareSwap:c2_2 ; CompareSwap       ; work         ;
+;       |CompareSwap:c2_3|      ; 9 (9)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SortingNetwork:sort_inst|CompareSwap:c2_3 ; CompareSwap       ; work         ;
+;       |CompareSwap:c3_0|      ; 9 (9)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SortingNetwork:sort_inst|CompareSwap:c3_0 ; CompareSwap       ; work         ;
+;       |CompareSwap:c3_1|      ; 9 (9)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SortingNetwork:sort_inst|CompareSwap:c3_1 ; CompareSwap       ; work         ;
+;       |CompareSwap:c4_0|      ; 9 (9)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SortingNetwork:sort_inst|CompareSwap:c4_0 ; CompareSwap       ; work         ;
+;       |CompareSwap:c4_1|      ; 17 (17)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SortingNetwork:sort_inst|CompareSwap:c4_1 ; CompareSwap       ; work         ;
+;       |CompareSwap:c4_2|      ; 17 (17)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SortingNetwork:sort_inst|CompareSwap:c4_2 ; CompareSwap       ; work         ;
+;       |CompareSwap:c4_3|      ; 9 (9)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SortingNetwork:sort_inst|CompareSwap:c4_3 ; CompareSwap       ; work         ;
+;       |CompareSwap:c5_0|      ; 17 (17)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SortingNetwork:sort_inst|CompareSwap:c5_0 ; CompareSwap       ; work         ;
+;       |CompareSwap:c5_1|      ; 17 (17)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SortingNetwork:sort_inst|CompareSwap:c5_1 ; CompareSwap       ; work         ;
+;       |CompareSwap:c6_1|      ; 17 (17)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |SortingNetworkTop|SortingNetwork:sort_inst|CompareSwap:c6_1 ; CompareSwap       ; work         ;
++-------------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+--------------------------------------------------------------+-------------------+--------------+
 Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
 
 
@@ -218,24 +269,234 @@ Note: For table entries with two numbers listed, the numbers in parentheses indi
 +----------------------------------------------+-------+
 ; Statistic                                    ; Value ;
 +----------------------------------------------+-------+
-; Total registers                              ; 0     ;
+; Total registers                              ; 363   ;
 ; Number of registers using Synchronous Clear  ; 0     ;
-; Number of registers using Synchronous Load   ; 0     ;
-; Number of registers using Asynchronous Clear ; 0     ;
+; Number of registers using Synchronous Load   ; 192   ;
+; Number of registers using Asynchronous Clear ; 363   ;
 ; Number of registers using Asynchronous Load  ; 0     ;
-; Number of registers using Clock Enable       ; 0     ;
+; Number of registers using Clock Enable       ; 64    ;
 ; Number of registers using Preset             ; 0     ;
 +----------------------------------------------+-------+
 
 
-+-----------------------------------------------------------------------------+
-; Parameter Settings for User Entity Instance: Top-level Entity: |compareswap ;
-+----------------+-------+----------------------------------------------------+
-; Parameter Name ; Value ; Type                                               ;
-+----------------+-------+----------------------------------------------------+
-; WIDTH          ; 8     ; Signed Integer                                     ;
-+----------------+-------+----------------------------------------------------+
++--------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: SampleBuffer:buf_inst ;
++----------------+-------+-------------------------------------------+
+; Parameter Name ; Value ; Type                                      ;
++----------------+-------+-------------------------------------------+
+; WIDTH          ; 8     ; Signed Integer                            ;
++----------------+-------+-------------------------------------------+
 Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-----------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: SortingNetwork:sort_inst ;
++----------------+-------+----------------------------------------------+
+; Parameter Name ; Value ; Type                                         ;
++----------------+-------+----------------------------------------------+
+; WIDTH          ; 8     ; Signed Integer                               ;
++----------------+-------+----------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c1_0 ;
++----------------+-------+---------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                          ;
++----------------+-------+---------------------------------------------------------------+
+; WIDTH          ; 8     ; Signed Integer                                                ;
++----------------+-------+---------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c1_1 ;
++----------------+-------+---------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                          ;
++----------------+-------+---------------------------------------------------------------+
+; WIDTH          ; 8     ; Signed Integer                                                ;
++----------------+-------+---------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c1_2 ;
++----------------+-------+---------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                          ;
++----------------+-------+---------------------------------------------------------------+
+; WIDTH          ; 8     ; Signed Integer                                                ;
++----------------+-------+---------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c1_3 ;
++----------------+-------+---------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                          ;
++----------------+-------+---------------------------------------------------------------+
+; WIDTH          ; 8     ; Signed Integer                                                ;
++----------------+-------+---------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c2_0 ;
++----------------+-------+---------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                          ;
++----------------+-------+---------------------------------------------------------------+
+; WIDTH          ; 8     ; Signed Integer                                                ;
++----------------+-------+---------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c2_1 ;
++----------------+-------+---------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                          ;
++----------------+-------+---------------------------------------------------------------+
+; WIDTH          ; 8     ; Signed Integer                                                ;
++----------------+-------+---------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c2_2 ;
++----------------+-------+---------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                          ;
++----------------+-------+---------------------------------------------------------------+
+; WIDTH          ; 8     ; Signed Integer                                                ;
++----------------+-------+---------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c2_3 ;
++----------------+-------+---------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                          ;
++----------------+-------+---------------------------------------------------------------+
+; WIDTH          ; 8     ; Signed Integer                                                ;
++----------------+-------+---------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c3_0 ;
++----------------+-------+---------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                          ;
++----------------+-------+---------------------------------------------------------------+
+; WIDTH          ; 8     ; Signed Integer                                                ;
++----------------+-------+---------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c3_1 ;
++----------------+-------+---------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                          ;
++----------------+-------+---------------------------------------------------------------+
+; WIDTH          ; 8     ; Signed Integer                                                ;
++----------------+-------+---------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c4_0 ;
++----------------+-------+---------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                          ;
++----------------+-------+---------------------------------------------------------------+
+; WIDTH          ; 8     ; Signed Integer                                                ;
++----------------+-------+---------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c4_1 ;
++----------------+-------+---------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                          ;
++----------------+-------+---------------------------------------------------------------+
+; WIDTH          ; 8     ; Signed Integer                                                ;
++----------------+-------+---------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c4_2 ;
++----------------+-------+---------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                          ;
++----------------+-------+---------------------------------------------------------------+
+; WIDTH          ; 8     ; Signed Integer                                                ;
++----------------+-------+---------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c4_3 ;
++----------------+-------+---------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                          ;
++----------------+-------+---------------------------------------------------------------+
+; WIDTH          ; 8     ; Signed Integer                                                ;
++----------------+-------+---------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c5_0 ;
++----------------+-------+---------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                          ;
++----------------+-------+---------------------------------------------------------------+
+; WIDTH          ; 8     ; Signed Integer                                                ;
++----------------+-------+---------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c5_1 ;
++----------------+-------+---------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                          ;
++----------------+-------+---------------------------------------------------------------+
+; WIDTH          ; 8     ; Signed Integer                                                ;
++----------------+-------+---------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c6_0 ;
++----------------+-------+---------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                          ;
++----------------+-------+---------------------------------------------------------------+
+; WIDTH          ; 8     ; Signed Integer                                                ;
++----------------+-------+---------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c6_1 ;
++----------------+-------+---------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                          ;
++----------------+-------+---------------------------------------------------------------+
+; WIDTH          ; 8     ; Signed Integer                                                ;
++----------------+-------+---------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: SortingNetwork:sort_inst|CompareSwap:c6_2 ;
++----------------+-------+---------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                          ;
++----------------+-------+---------------------------------------------------------------+
+; WIDTH          ; 8     ; Signed Integer                                                ;
++----------------+-------+---------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "SortingNetwork:sort_inst"                                                                       ;
++------------------+--------+----------+-------------------------------------------------------------------------------------+
+; Port             ; Type   ; Severity ; Details                                                                             ;
++------------------+--------+----------+-------------------------------------------------------------------------------------+
+; out_data[55..32] ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
+; out_data[23..8]  ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++------------------+--------+----------+-------------------------------------------------------------------------------------+
 
 
 +-----------------------------------------------------+
@@ -243,15 +504,24 @@ Note: In order to hide this table in the UI and the text report file, please set
 +-----------------------+-----------------------------+
 ; Type                  ; Count                       ;
 +-----------------------+-----------------------------+
-; arriav_lcell_comb     ; 22                          ;
-;     normal            ; 22                          ;
-;         4 data inputs ; 7                           ;
-;         5 data inputs ; 14                          ;
-;         6 data inputs ; 1                           ;
-; boundary_port         ; 32                          ;
+; arriav_ff             ; 363                         ;
+;     CLR               ; 107                         ;
+;     CLR SLD           ; 192                         ;
+;     ENA CLR           ; 64                          ;
+; arriav_lcell_comb     ; 253                         ;
+;     arith             ; 153                         ;
+;         0 data inputs ; 17                          ;
+;         2 data inputs ; 136                         ;
+;     normal            ; 100                         ;
+;         0 data inputs ; 1                           ;
+;         1 data inputs ; 6                           ;
+;         2 data inputs ; 1                           ;
+;         3 data inputs ; 41                          ;
+;         4 data inputs ; 51                          ;
+; boundary_port         ; 67                          ;
 ;                       ;                             ;
-; Max LUT depth         ; 3.00                        ;
-; Average LUT depth     ; 2.74                        ;
+; Max LUT depth         ; 2.80                        ;
+; Average LUT depth     ; 1.64                        ;
 +-----------------------+-----------------------------+
 
 
@@ -270,24 +540,53 @@ Note: In order to hide this table in the UI and the text report file, please set
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 22.1std.2 Build 922 07/20/2023 SC Lite Edition
-    Info: Processing started: Sun Jun  7 17:43:22 2026
-Info: Command: quartus_map --read_settings_files=on --write_settings_files=off sortingnetworktop -c sortingnetworktop
+    Info: Processing started: Thu Jun 18 22:49:35 2026
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off SortingNetworkTop -c sortingnetworktop
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 4 of the 4 processors detected
+Info (12021): Found 1 design units, including 1 entities, in source file sortingnetworktop.v
+    Info (12023): Found entity 1: SortingNetworkTop File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetworkTop.v Line: 17
+Info (12021): Found 1 design units, including 1 entities, in source file sortingnetwork_tb.v
+    Info (12023): Found entity 1: sortingnetwork_tb File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetwork_tb.v Line: 10
+Info (12021): Found 1 design units, including 1 entities, in source file sortingnetwork.v
+    Info (12023): Found entity 1: SortingNetwork File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetwork.v Line: 17
+Info (12021): Found 1 design units, including 1 entities, in source file sevensegdriver.v
+    Info (12023): Found entity 1: SevenSegDriver File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SevenSegDriver.v Line: 12
+Info (12021): Found 1 design units, including 1 entities, in source file samplebuffer.v
+    Info (12023): Found entity 1: SampleBuffer File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SampleBuffer.v Line: 15
+Info (12021): Found 1 design units, including 1 entities, in source file compareswap_tb.v
+    Info (12023): Found entity 1: CompareSwap_tb File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/CompareSwap_tb.v Line: 8
 Info (12021): Found 1 design units, including 1 entities, in source file compareswap.v
-    Info (12023): Found entity 1: compareswap File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v Line: 14
-Info (12127): Elaborating entity "compareswap" for the top level hierarchy
+    Info (12023): Found entity 1: CompareSwap File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/CompareSwap.v Line: 14
+Info (12127): Elaborating entity "SortingNetworkTop" for the top level hierarchy
+Info (12128): Elaborating entity "SampleBuffer" for hierarchy "SampleBuffer:buf_inst" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetworkTop.v Line: 50
+Info (12128): Elaborating entity "SortingNetwork" for hierarchy "SortingNetwork:sort_inst" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetworkTop.v Line: 62
+Info (12128): Elaborating entity "CompareSwap" for hierarchy "SortingNetwork:sort_inst|CompareSwap:c1_0" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetwork.v Line: 52
+Info (12128): Elaborating entity "SevenSegDriver" for hierarchy "SevenSegDriver:h0" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetworkTop.v Line: 70
 Info (286030): Timing-Driven Synthesis is running
+Warning (13024): Output pins are stuck at VCC or GND
+    Warning (13410): Pin "LEDR[3]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetworkTop.v Line: 34
+    Warning (13410): Pin "LEDR[4]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetworkTop.v Line: 34
+    Warning (13410): Pin "LEDR[5]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetworkTop.v Line: 34
+    Warning (13410): Pin "LEDR[6]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetworkTop.v Line: 34
+    Warning (13410): Pin "LEDR[7]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetworkTop.v Line: 34
+    Warning (13410): Pin "LEDR[8]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetworkTop.v Line: 34
+    Warning (13410): Pin "LEDR[9]" is stuck at GND File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetworkTop.v Line: 34
 Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
     Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
-Info (21057): Implemented 54 device resources after synthesis - the final resource count might be different
-    Info (21058): Implemented 16 input pins
-    Info (21059): Implemented 16 output pins
-    Info (21061): Implemented 22 logic cells
-Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 1 warning
-    Info: Peak virtual memory: 4850 megabytes
-    Info: Processing ended: Sun Jun  7 17:43:32 2026
-    Info: Elapsed time: 00:00:10
-    Info: Total CPU time (on all processors): 00:00:22
+Warning (21074): Design contains 4 input pin(s) that do not drive logic
+    Warning (15610): No output dependent on input pin "SW[8]" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetworkTop.v Line: 22
+    Warning (15610): No output dependent on input pin "SW[9]" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetworkTop.v Line: 22
+    Warning (15610): No output dependent on input pin "KEY[2]" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetworkTop.v Line: 23
+    Warning (15610): No output dependent on input pin "KEY[3]" File: C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/SortingNetworkTop.v Line: 23
+Info (21057): Implemented 633 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 15 input pins
+    Info (21059): Implemented 52 output pins
+    Info (21061): Implemented 566 logic cells
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 14 warnings
+    Info: Peak virtual memory: 4857 megabytes
+    Info: Processing ended: Thu Jun 18 22:49:56 2026
+    Info: Elapsed time: 00:00:21
+    Info: Total CPU time (on all processors): 00:00:20
 
 

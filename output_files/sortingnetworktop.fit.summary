@@ -1,13 +1,13 @@
-Fitter Status : Successful - Sun Jun  7 17:44:10 2026
+Fitter Status : Successful - Thu Jun 18 22:50:47 2026
 Quartus Prime Version : 22.1std.2 Build 922 07/20/2023 SC Lite Edition
 Revision Name : sortingnetworktop
-Top-level Entity Name : compareswap
+Top-level Entity Name : SortingNetworkTop
 Family : Cyclone V
 Device : 5CSEMA5F31C6
 Timing Models : Final
-Logic utilization (in ALMs) : 12 / 32,070 ( < 1 % )
-Total registers : 0
-Total pins : 32 / 457 ( 7 % )
+Logic utilization (in ALMs) : 221 / 32,070 ( < 1 % )
+Total registers : 405
+Total pins : 67 / 457 ( 15 % )
 Total virtual pins : 0
 Total block memory bits : 0 / 4,065,280 ( 0 % )
 Total RAM Blocks : 0 / 397 ( 0 % )

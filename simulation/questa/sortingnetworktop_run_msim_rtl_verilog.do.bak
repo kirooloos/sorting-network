@@ -1,0 +1,13 @@
+transcript on
+if {[file exists rtl_work]} {
+	vdel -lib rtl_work -all
+}
+vlib rtl_work
+vmap work rtl_work
+
+vlog -vlog01compat -work work +incdir+C:/Users/kyrol/Workspace\ personal/sorting-network/sorting-network {C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/compareswap.v}
+vlog -vlog01compat -work work +incdir+C:/Users/kyrol/Workspace\ personal/sorting-network/sorting-network {C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/sortingnetworktop.v}
+vlog -vlog01compat -work work +incdir+C:/Users/kyrol/Workspace\ personal/sorting-network/sorting-network {C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/sortingnetwork.v}
+vlog -vlog01compat -work work +incdir+C:/Users/kyrol/Workspace\ personal/sorting-network/sorting-network {C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/samplebuffer.v}
+vlog -sv -work work +incdir+C:/Users/kyrol/Workspace\ personal/sorting-network/sorting-network {C:/Users/kyrol/Workspace personal/sorting-network/sorting-network/sevensegdriver.sv}
+

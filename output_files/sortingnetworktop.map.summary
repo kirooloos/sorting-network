@@ -1,11 +1,11 @@
-Analysis & Synthesis Status : Successful - Sun Jun  7 17:43:32 2026
+Analysis & Synthesis Status : Successful - Thu Jun 18 22:49:56 2026
 Quartus Prime Version : 22.1std.2 Build 922 07/20/2023 SC Lite Edition
 Revision Name : sortingnetworktop
-Top-level Entity Name : compareswap
+Top-level Entity Name : SortingNetworkTop
 Family : Cyclone V
 Logic utilization (in ALMs) : N/A
-Total registers : 0
-Total pins : 32
+Total registers : 363
+Total pins : 67
 Total virtual pins : 0
 Total block memory bits : 0
 Total DSP Blocks : 0
